@@ -1,6 +1,6 @@
 # Tournament API
 
-Autor projektu — Cyberchilles.
+Autor projektu: Cyberchilles.
 
 API GraphQL do obsługi turniejów pucharowych. ASP.NET Core, HotChocolate, SQLite, Entity Framework Core i JWT.
 
